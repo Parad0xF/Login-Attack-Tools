@@ -37,7 +37,12 @@ Login-Attack-Tools
 ├── Proxy/
 │   └── proxy.py               # Minimal threaded HTTP proxy (port 8080)
 ├── Target/                    # Vulnerable PHP web app (login / register)
-│   ├── index.php, login.php, register.php, home.php, logout.php, navbar.php
+│   ├── index.php
+|   ├── login.php, 
+|   ├── register.php
+|   ├── home.php
+|   ├── logout.php
+|   ├── navbar.php   
 └── README.md                  # You are here
 ```
 
